@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I’m Ashutosh Kumar 👋
 
-<!--
-**Ashutosh-1510/Ashutosh-1510** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech Computer Science Engineering (2027) | Aspiring Software Engineer**
 
-Here are some ideas to get you started:
+I am a final-year student at Chandigarh Group of Colleges, Jhanjeri, graduating in June 2027. I am strengthening my software development and problem-solving skills through academic projects and hands-on practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical skills
+- **Programming:** C, C++, JavaScript, Python (basic)
+- **Problem solving:** Data Structures & Algorithms, OOP
+- **Web development:** HTML, CSS, React.js, Node.js, Express.js, REST APIs
+- **Databases & tools:** MongoDB, MySQL, Git, GitHub
+
+## Coding achievements
+- Solved 400+ coding problems across LeetCode, GeeksforGeeks and CodeChef.
+- Secured 9th position in the Code Catana 2.0 coding competition.
+
+## Learning portfolio
+- [Web-Dev](https://github.com/Ashutosh-1510/Web-Dev) — web development exercises and practice code.
+- Currently improving full-stack development skills and building practical experience.
+
+## Open to opportunities
+Available for a full-time software engineering internship; also open to graduate trainee roles after graduation. Preferred locations: Noida and Greater Noida.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ashutosh2005/)
